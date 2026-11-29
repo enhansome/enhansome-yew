@@ -90,10 +90,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T23:36:28Z",
-            "open_issues": 1016,
+            "open_issues": 1024,
             "owner": "huggingface",
             "repo": "candle",
-            "stars": 21436,
+            "stars": 21445,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:11.438Z"
@@ -110,11 +110,11 @@
             "id": 615853935,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T20:03:37Z",
-            "open_issues": 234,
+            "last_commit": "2026-11-28T18:54:52Z",
+            "open_issues": 237,
             "owner": "apache",
             "repo": "iggy",
-            "stars": 5366,
+            "stars": 5372,
             "topics": [
               "apache",
               "http",
@@ -172,11 +172,11 @@
             "id": 548107829,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T19:20:22Z",
-            "open_issues": 68,
+            "last_commit": "2026-11-28T10:00:32Z",
+            "open_issues": 70,
             "owner": "security-union",
             "repo": "videocall-rs",
-            "stars": 1813,
+            "stars": 1816,
             "topics": [
               "actix-web",
               "dioxus",
@@ -288,11 +288,11 @@
             "id": 532135806,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T19:31:10Z",
-            "open_issues": 129,
+            "last_commit": "2026-11-28T19:11:19Z",
+            "open_issues": 128,
             "owner": "madeofpendletonwool",
             "repo": "PinePods",
-            "stars": 1097,
+            "stars": 1101,
             "topics": [
               "fastapi",
               "hacktoberfest",
@@ -1472,7 +1472,7 @@
             "open_issues": 4,
             "owner": "TheBestTvarynka",
             "repo": "crypto-helper",
-            "stars": 41,
+            "stars": 40,
             "topics": [
               "asn1",
               "asn1-decoder",
@@ -1548,8 +1548,8 @@
             "id": 588184956,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T02:10:58Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-28T17:53:51Z",
+            "open_issues": 9,
             "owner": "celestia-island",
             "repo": "hikari",
             "stars": 26,
@@ -1849,7 +1849,7 @@
             "id": 764232320,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:36:35Z",
+            "last_commit": "2026-11-28T13:19:01Z",
             "open_issues": 6,
             "owner": "langyo",
             "repo": "0721",
@@ -2287,7 +2287,7 @@
             "open_issues": 1,
             "owner": "rksm",
             "repo": "axum-yew-setup",
-            "stars": 142,
+            "stars": 141,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:11.438Z"
@@ -3549,7 +3549,7 @@
                 "open_issues": 568,
                 "owner": "wasm-bindgen",
                 "repo": "wasm-bindgen",
-                "stars": 9236,
+                "stars": 9235,
                 "topics": [
                   "binding-generator",
                   "javascript",
@@ -3673,11 +3673,11 @@
             "id": 196701619,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:01:08Z",
-            "open_issues": 1473,
+            "last_commit": "2026-11-28T16:11:42Z",
+            "open_issues": 1476,
             "owner": "tauri-apps",
             "repo": "tauri",
-            "stars": 113198,
+            "stars": 113230,
             "topics": [
               "app-framework",
               "cross-platform",
@@ -3708,7 +3708,7 @@
             "open_issues": 591,
             "owner": "WebAssembly",
             "repo": "binaryen",
-            "stars": 8689,
+            "stars": 8694,
             "topics": [
               "c-plus-plus",
               "compilers",
@@ -3735,7 +3735,7 @@
             "open_issues": 241,
             "owner": "WebAssembly",
             "repo": "wabt",
-            "stars": 8222,
+            "stars": 8224,
             "topics": [
               "webassembly"
             ]
@@ -3787,7 +3787,7 @@
             "open_issues": 142,
             "owner": "trunk-rs",
             "repo": "trunk",
-            "stars": 4436,
+            "stars": 4437,
             "topics": [
               "assets",
               "build-tool",
@@ -4174,10 +4174,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T17:51:54Z",
-            "open_issues": 948,
+            "open_issues": 950,
             "owner": "DioxusLabs",
             "repo": "dioxus",
-            "stars": 39952,
+            "stars": 39946,
             "topics": [
               "android",
               "css",
@@ -4208,8 +4208,8 @@
             "id": 519882617,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:19:35Z",
-            "open_issues": 122,
+            "last_commit": "2026-11-28T18:54:05Z",
+            "open_issues": 115,
             "owner": "leptos-rs",
             "repo": "leptos",
             "stars": 21581,
@@ -4400,11 +4400,11 @@
             "id": 21938243,
             "language": "Rust",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-27T21:47:19Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-28T20:46:18Z",
+            "open_issues": 8,
             "owner": "rust-unofficial",
             "repo": "awesome-rust",
-            "stars": 60878,
+            "stars": 60892,
             "topics": [
               "awesome",
               "rust"
@@ -4428,7 +4428,7 @@
             "open_issues": 164,
             "owner": "mbasso",
             "repo": "awesome-wasm",
-            "stars": 9693,
+            "stars": 9694,
             "topics": [
               "awesome",
               "awesome-list",
@@ -4469,7 +4469,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:13:22.598Z",
+    "last_updated": "2026-11-29T00:50:10.156Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of awesome things related to Yew / WebAssembly.",
